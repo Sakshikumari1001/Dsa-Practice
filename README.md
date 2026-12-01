@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [2293-min-max-game](https://github.com/sakshikumari01/Dsa-Practice/tree/master/2293-min-max-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sakshikumari01/Dsa-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Bit Manipulation
 |  |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0412-fizz-buzz](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0415-add-strings) |
+| [2293-min-max-game](https://github.com/sakshikumari01/Dsa-Practice/tree/master/2293-min-max-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sakshikumari01/Dsa-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Sliding Window
 |  |
