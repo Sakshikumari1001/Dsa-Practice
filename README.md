@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0342-power-of-four) |
+| [1763-longest-nice-substring](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1763-longest-nice-substring) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0594-longest-harmonious-subsequence) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [1763-longest-nice-substring](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1763-longest-nice-substring) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sakshikumari01/Dsa-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Binary Search
 |  |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0415-add-strings) |
+| [1763-longest-nice-substring](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1763-longest-nice-substring) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -230,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0148-sort-list) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0240-search-a-2d-matrix-ii) |
+| [1763-longest-nice-substring](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1763-longest-nice-substring) |
 ## Matrix
 |  |
 | ------- |
@@ -249,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0219-contains-duplicate-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0643-maximum-average-subarray-i) |
+| [1763-longest-nice-substring](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1763-longest-nice-substring) |
 ## Database
 |  |
 | ------- |
