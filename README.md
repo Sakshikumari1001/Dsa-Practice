@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0050-powx-n) |
 | [0168-excel-sheet-column-title](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0171-excel-sheet-column-number) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0012-integer-to-roman) |
+| [0043-multiply-strings](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0043-multiply-strings) |
 | [0125-valid-palindrome](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0168-excel-sheet-column-title) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0043-multiply-strings) |
 | [0412-fizz-buzz](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0415-add-strings) |
 | [2293-min-max-game](https://github.com/sakshikumari01/Dsa-Practice/tree/master/2293-min-max-game) |
