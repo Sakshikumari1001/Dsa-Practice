@@ -314,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1587-bank-account-summary-ii](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1587-bank-account-summary-ii) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1729-find-followers-count](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1729-find-followers-count) |
+| [1741-find-total-time-spent-by-each-employee](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1873-calculate-special-bonus](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1873-calculate-special-bonus) |
 ## Stack
 |  |
