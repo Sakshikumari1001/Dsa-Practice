@@ -323,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1661-average-time-of-process-per-machine](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1661-average-time-of-process-per-machine) |
 | [1729-find-followers-count](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1729-find-followers-count) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1741-find-total-time-spent-by-each-employee) |
+| [1757-recyclable-and-low-fat-products](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1873-calculate-special-bonus) |
 ## Stack
 |  |
