@@ -328,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1741-find-total-time-spent-by-each-employee](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1873-calculate-special-bonus) |
+| [1934-confirmation-rate](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1934-confirmation-rate) |
 ## Stack
 |  |
 | ------- |
