@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0463-island-perimeter) |
 | [0594-longest-harmonious-subsequence](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0643-maximum-average-subarray-i) |
+| [0912-sort-an-array](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0912-sort-an-array) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [2293-min-max-game](https://github.com/sakshikumari01/Dsa-Practice/tree/master/2293-min-max-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sakshikumari01/Dsa-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0594-longest-harmonious-subsequence) |
+| [0912-sort-an-array](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0912-sort-an-array) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 ## Linked List
 |  |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0148-sort-list) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0240-search-a-2d-matrix-ii) |
+| [0912-sort-an-array](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0912-sort-an-array) |
 | [1763-longest-nice-substring](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1763-longest-nice-substring) |
 ## Matrix
 |  |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0148-sort-list) |
+| [0912-sort-an-array](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0912-sort-an-array) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -371,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0264-ugly-number-ii) |
+| [0912-sort-an-array](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0912-sort-an-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sakshikumari01/Dsa-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Doubly-Linked List
 |  |
@@ -408,4 +413,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0303-range-sum-query-immutable) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
