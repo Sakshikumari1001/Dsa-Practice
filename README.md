@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0414-third-maximum-number) |
 | [0463-island-perimeter](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0463-island-perimeter) |
 | [0594-longest-harmonious-subsequence](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0643-maximum-average-subarray-i) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0414-third-maximum-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0594-longest-harmonious-subsequence) |
 | [0912-sort-an-array](https://github.com/sakshikumari01/Dsa-Practice/tree/master/0912-sort-an-array) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/sakshikumari01/Dsa-Practice/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
